@@ -331,10 +331,14 @@ section:nth-child(even) { background-color: rgba(13, 27, 46, 0.35); }
   backdrop-filter: blur(4px);
   z-index: 998;
   opacity: 0;
+  pointer-events: none;
   transition: opacity var(--transition-base);
 }
 
-.nav-overlay.visible { opacity: 1; }
+.nav-overlay.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
 
 @media (max-width: 900px) {
   .hamburger { display: flex; }
